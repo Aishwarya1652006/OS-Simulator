@@ -6,27 +6,11 @@ const Dashboard = () => {
     const modules = [
         {
             id: 'cpu-scheduler',
-            title: 'CPU Scheduler',
-            description: 'Visualize CPU scheduling algorithms (FCFS, SJF, Priority, Round Robin)',
+            title: 'CPU Scheduling Techniques',
+            description: 'Visualize, simulate, and compare CPU scheduling algorithms (FCFS, SJF, Priority, Round Robin) with interactive Gantt charts, performance metrics, and step-by-step AI explanations.',
             icon: '⚙️',
             gradient: 'var(--gradient-primary)',
             path: '/cpu-scheduler'
-        },
-        {
-            id: 'memory',
-            title: 'Memory Management',
-            description: 'Explore paging, page tables, and page replacement algorithms',
-            icon: '💾',
-            gradient: 'var(--gradient-secondary)',
-            path: '/memory'
-        },
-        {
-            id: 'filesystem',
-            title: 'File System',
-            description: 'Learn file operations and block-level storage management',
-            icon: '📁',
-            gradient: 'var(--gradient-warning)',
-            path: '/filesystem'
         }
     ];
 
@@ -39,10 +23,10 @@ const Dashboard = () => {
                     transition={{ duration: 0.5 }}
                 >
                     <h1 className="dashboard-title">
-                        <span className="title-gradient">OS Simulator</span>
+                        <span className="title-gradient">CPU Scheduling Simulator</span>
                     </h1>
                     <p className="dashboard-subtitle">
-                        Interactive Operating System Visualizer for Education
+                        Interactive Operating System CPU Scheduling Techniques Visualizer
                     </p>
                 </motion.div>
             </header>
@@ -69,7 +53,7 @@ const Dashboard = () => {
                                     <h2 className="module-title">{module.title}</h2>
                                     <p className="module-description">{module.description}</p>
                                 </div>
-                                <div className="module-arrow">→</div>
+                                <div className="module-arrow">Launch Simulator →</div>
                             </Link>
                         </motion.div>
                     ))}
@@ -79,32 +63,32 @@ const Dashboard = () => {
                     className="features-section"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
-                    transition={{ delay: 0.7, duration: 0.5 }}
+                    transition={{ delay: 0.5, duration: 0.5 }}
                 >
-                    <h2>Features</h2>
+                    <h2>Key Features</h2>
                     <div className="features-grid">
                         <div className="feature-card">
                             <h3>📊 Real-time Visualization</h3>
-                            <p>Watch processes execute step-by-step with interactive timelines and state diagrams</p>
+                            <p>Watch processes execute step-by-step with interactive Gantt charts, ready queues, and timeline state diagrams</p>
                         </div>
                         <div className="feature-card">
                             <h3>🎓 Educational Explanations</h3>
-                            <p>Learn with detailed explanations of every OS decision and algorithm choice</p>
+                            <p>Learn with detailed explanations of every CPU scheduling decision, preemption, and algorithm choice</p>
                         </div>
                         <div className="feature-card">
                             <h3>📈 Performance Metrics</h3>
-                            <p>Analyze waiting time, turnaround time, CPU utilization, and page faults</p>
+                            <p>Analyze waiting time, turnaround time, response time, throughput, and CPU utilization in real time</p>
                         </div>
                         <div className="feature-card">
-                            <h3>🎯 Custom Scenarios</h3>
-                            <p>Create and test your own process configurations and memory access patterns</p>
+                            <h3>🎯 Multi-Algorithm Comparison</h3>
+                            <p>Run all 4 algorithms simultaneously with custom workloads and get intelligent workload recommendations</p>
                         </div>
                     </div>
                 </motion.section>
             </main>
 
             <footer className="dashboard-footer">
-                <p>&copy; 2025 OS Simulator - Educational Project</p>
+                <p>CPU Scheduling Simulator</p>
             </footer>
         </div>
     );

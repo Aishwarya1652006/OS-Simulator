@@ -457,7 +457,7 @@ const CPUScheduler = () => {
                     </div>
                 </div>
                 <button className="help-btn" onClick={() => setShowHelp(true)}>
-                    ❓ Help
+                    Help
                 </button>
             </header>
 
@@ -848,20 +848,36 @@ const CPUScheduler = () => {
                                     <h3>📊 Available Algorithms</h3>
                                     <div className="algorithm-grid">
                                         <div className="algo-card">
-                                            <strong>FCFS</strong>
-                                            <p>First Come First Serve - executes in arrival order. Simple but can cause convoy effect.</p>
+                                            <strong>FCFS (First-Come, First-Served)</strong>
+                                            <p>Executes processes strictly in arrival order.</p>
+                                            <div className="help-pros-cons">
+                                                <div className="help-pros"><span className="pro-tag">✓ Advantages:</span> Simple implementation, no starvation, predictable.</div>
+                                                <div className="help-cons"><span className="con-tag">✗ Disadvantages:</span> Convoy effect, poor average waiting time.</div>
+                                            </div>
                                         </div>
                                         <div className="algo-card">
                                             <strong>SJF / SRTF</strong>
-                                            <p>Shortest Job First - optimal average waiting time. Enable preemptive for Shortest Remaining Time First.</p>
+                                            <p>Selects process with shortest burst time (preemptive = SRTF).</p>
+                                            <div className="help-pros-cons">
+                                                <div className="help-pros"><span className="pro-tag">✓ Advantages:</span> Optimal minimum average waiting time.</div>
+                                                <div className="help-cons"><span className="con-tag">✗ Disadvantages:</span> Starvation for long processes, burst prediction needed.</div>
+                                            </div>
                                         </div>
                                         <div className="algo-card">
-                                            <strong>Priority</strong>
-                                            <p>Higher priority (lower number) runs first. Can cause starvation of low-priority processes.</p>
+                                            <strong>Priority Scheduling</strong>
+                                            <p>Allocates CPU to processes with higher priority first.</p>
+                                            <div className="help-pros-cons">
+                                                <div className="help-pros"><span className="pro-tag">✓ Advantages:</span> Critical tasks get CPU fast, ideal for real-time.</div>
+                                                <div className="help-cons"><span className="con-tag">✗ Disadvantages:</span> Starvation for low-priority processes, priority inversion.</div>
+                                            </div>
                                         </div>
                                         <div className="algo-card">
-                                            <strong>Round Robin</strong>
-                                            <p>Time-sliced execution with configurable quantum. Fair for interactive systems.</p>
+                                            <strong>Round Robin (RR)</strong>
+                                            <p>Time-sliced execution with a fixed time quantum.</p>
+                                            <div className="help-pros-cons">
+                                                <div className="help-pros"><span className="pro-tag">✓ Advantages:</span> Fair CPU sharing, great response time, no starvation.</div>
+                                                <div className="help-cons"><span className="con-tag">✗ Disadvantages:</span> Context-switch overhead, sensitive to quantum size.</div>
+                                            </div>
                                         </div>
                                     </div>
                                 </section>

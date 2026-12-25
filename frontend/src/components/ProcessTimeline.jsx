@@ -6,27 +6,28 @@ const ProcessTimeline = ({ ganttChart }) => {
         return <div className="no-data">No timeline data available</div>;
     }
 
-    // Dynamic color generation for unlimited processes
+    // Dynamic color generation for unlimited processes (Pastel palette)
     const generateProcessColor = (pid) => {
         const predefinedColors = {
-            1: 'hsl(210, 90%, 55%)',   // Blue
-            2: 'hsl(145, 70%, 50%)',   // Green
-            3: 'hsl(280, 80%, 60%)',   // Purple
-            4: 'hsl(25, 90%, 60%)',    // Orange
-            5: 'hsl(330, 80%, 65%)',   // Pink
-            6: 'hsl(180, 75%, 50%)',   // Cyan
+            1: '#93c5fd',   // Pastel Sky Blue
+            2: '#86efac',   // Pastel Mint Green
+            3: '#c4b5fd',   // Pastel Lavender
+            4: '#fdba74',   // Pastel Peach
+            5: '#f9a8d4',   // Pastel Blossom Pink
+            6: '#67e8f9',   // Pastel Aqua Cyan
+            7: '#fde047',   // Pastel Butter Yellow
+            8: '#a5b4fc',   // Pastel Periwinkle
         };
 
-        // Use predefined colors for first 6 processes
+        // Use predefined colors for first 8 processes
         if (predefinedColors[pid]) {
             return predefinedColors[pid];
         }
 
-        // Generate unique colors for additional processes using HSL
-        // Distribute hue evenly across color wheel (0-360 degrees)
-        const hue = ((pid - 1) * 137.5) % 360; // Golden angle for better distribution
-        const saturation = 70 + (pid % 3) * 10; // Vary saturation 70-90%
-        const lightness = 50 + (pid % 2) * 10;  // Vary lightness 50-60%
+        // Generate unique pastel colors for additional processes using HSL
+        const hue = ((pid - 1) * 137.5) % 360; // Golden angle for distribution
+        const saturation = 65 + (pid % 3) * 5; // 65-75%
+        const lightness = 78 + (pid % 2) * 4;  // 78-82% (soft pastel)
 
         return `hsl(${hue}, ${saturation}%, ${lightness}%)`;
     };

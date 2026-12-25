@@ -2,12 +2,16 @@
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background: radial-gradient(circle at 10% 15%, rgba(247, 131, 172, 0.07) 0%, transparent 40%),
+                radial-gradient(circle at 90% 10%, rgba(116, 192, 252, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 50% 80%, rgba(177, 151, 252, 0.07) 0%, transparent 50%),
+                var(--clr-bg-primary);
 }
 
 .dashboard-header {
     padding: var(--space-3xl) 0 var(--space-2xl);
     text-align: center;
-    background: linear-gradient(180deg, var(--clr-bg-secondary) 0%, transparent 100%);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, transparent 100%);
 }
 
 .dashboard-title {
@@ -15,17 +19,19 @@
 }
 
 .title-gradient {
-    background: var(--gradient-primary);
+    background: linear-gradient(135deg, #845ef7 0%, #339af0 50%, #20c997 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     font-size: var(--font-size-4xl);
     font-weight: 800;
+    letter-spacing: -0.02em;
 }
 
 .dashboard-subtitle {
     font-size: var(--font-size-lg);
     color: var(--clr-text-secondary);
+    font-weight: 500;
 }
 
 .dashboard-main {
@@ -35,9 +41,10 @@
 
 .modules-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: 1fr;
     gap: var(--space-xl);
-    margin-bottom: var(--space-3xl);
+    max-width: 760px;
+    margin: 0 auto var(--space-3xl);
 }
 
 .module-card {
@@ -52,6 +59,7 @@
     transition: all var(--transition-base);
     position: relative;
     overflow: hidden;
+    box-shadow: 0 4px 16px rgba(148, 163, 184, 0.08);
 }
 
 .module-card::before {
@@ -61,7 +69,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background: var(--gradient-glass);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.1));
     opacity: 0;
     transition: opacity var(--transition-base);
 }
@@ -69,7 +77,7 @@
 .module-card:hover {
     transform: translateY(-5px);
     border-color: var(--clr-accent-purple);
-    box-shadow: var(--shadow-xl), var(--shadow-glow);
+    box-shadow: 0 16px 36px rgba(177, 151, 252, 0.22);
 }
 
 .module-card:hover::before {
@@ -86,6 +94,7 @@
     font-size: 2rem;
     flex-shrink: 0;
     z-index: 1;
+    box-shadow: 0 4px 12px rgba(100, 116, 139, 0.1);
 }
 
 .module-content {
@@ -97,6 +106,7 @@
     font-size: var(--font-size-xl);
     margin-bottom: var(--space-xs);
     color: var(--clr-text-primary);
+    font-weight: 700;
 }
 
 .module-description {
@@ -106,14 +116,24 @@
 }
 
 .module-arrow {
-    font-size: var(--font-size-2xl);
-    color: var(--clr-accent-purple);
-    transition: transform var(--transition-base);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    transition: all var(--transition-base);
     z-index: 1;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.25);
 }
 
 .module-card:hover .module-arrow {
-    transform: translateX(5px);
+    transform: translateX(4px);
+    box-shadow: 0 6px 16px rgba(139, 92, 246, 0.35);
 }
 
 .features-section {
@@ -124,6 +144,7 @@
     text-align: center;
     margin-bottom: var(--space-2xl);
     font-size: var(--font-size-3xl);
+    color: var(--clr-text-primary);
 }
 
 .features-grid {
@@ -135,27 +156,29 @@
 
 .feature-card {
     padding: var(--space-lg);
-    background: var(--card-glass);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #ffffff;
+    border: 1px solid var(--clr-border);
     border-radius: var(--radius-lg);
+    box-shadow: 0 2px 8px rgba(148, 163, 184, 0.06);
     transition: all var(--transition-base);
 }
 
 .feature-card:hover {
     transform: translateY(-3px);
-    border-color: rgba(255, 255, 255, 0.15);
+    border-color: #cbd5e1;
+    box-shadow: 0 8px 20px rgba(148, 163, 184, 0.12);
 }
 
 .feature-card h3 {
     font-size: var(--font-size-lg);
     margin-bottom: var(--space-sm);
     color: var(--clr-text-primary);
+    font-weight: 600;
 }
 
 .feature-card p {
     font-size: var(--font-size-sm);
-    color: var(--clr-text-tertiary);
+    color: var(--clr-text-secondary);
     line-height: 1.6;
 }
 
@@ -165,6 +188,7 @@
     border-top: 1px solid var(--clr-border);
     color: var(--clr-text-muted);
     font-size: var(--font-size-sm);
+    background: #ffffff;
 }
 
 @media (max-width: 768px) {

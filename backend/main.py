@@ -4,12 +4,12 @@ Main FastAPI application entry point.
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routes import scheduler_routes, memory_routes, filesystem_routes, scenario_routes
+from routes import scheduler_routes, scenario_routes
 
 # Create FastAPI app
 app = FastAPI(
-    title="OS Simulator API",
-    description="Educational Operating System Simulator - Backend API",
+    title="CPU Scheduling Simulator API",
+    description="Educational CPU Scheduling Simulator - Backend API",
     version="1.0.0"
 )
 
@@ -24,8 +24,6 @@ app.add_middleware(
 
 # Include routers
 app.include_router(scheduler_routes.router, prefix="/api/scheduler", tags=["CPU Scheduling"])
-app.include_router(memory_routes.router, prefix="/api/memory", tags=["Memory Management"])
-app.include_router(filesystem_routes.router, prefix="/api/filesystem", tags=["File System"])
 app.include_router(scenario_routes.router, prefix="/api/scenarios", tags=["Scenarios"])
 
 

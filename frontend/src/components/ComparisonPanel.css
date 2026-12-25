@@ -6,6 +6,7 @@
     color: var(--clr-text-primary);
     margin-bottom: var(--space-lg);
     font-size: var(--font-size-2xl);
+    font-weight: 700;
 }
 
 .no-comparison-data {
@@ -14,13 +15,14 @@
     color: var(--clr-text-muted);
 }
 
-/* Recommendation Section */
+/* Recommendation Section - Pastel Butter / Honey Card */
 .recommendation-section {
-    background: linear-gradient(135deg, rgba(251, 146, 60, 0.1), rgba(251, 191, 36, 0.1));
-    border: 2px solid var(--clr-accent-orange);
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border: 2px solid #fcd34d;
     border-radius: var(--radius-lg);
     padding: var(--space-lg);
     margin-bottom: var(--space-xl);
+    box-shadow: 0 4px 15px rgba(251, 191, 36, 0.15);
 }
 
 .recommendation-header {
@@ -35,9 +37,10 @@
 }
 
 .recommendation-header h3 {
-    color: var(--clr-accent-orange);
+    color: #b45309;
     font-size: var(--font-size-xl);
     margin: 0;
+    font-weight: 700;
 }
 
 .recommendation-stats {
@@ -51,35 +54,38 @@
     display: flex;
     flex-direction: column;
     padding: var(--space-sm) var(--space-md);
-    background: rgba(255, 255, 255, 0.05);
+    background: #ffffff;
     border-radius: var(--radius-md);
-    border: 1px solid rgba(251, 146, 60, 0.3);
+    border: 1px solid #fde68a;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
 .stat-label {
     font-size: var(--font-size-xs);
-    color: var(--clr-text-tertiary);
+    color: #78350f;
     margin-bottom: var(--space-xs);
+    font-weight: 600;
 }
 
 .stat-value {
     font-size: var(--font-size-lg);
-    font-weight: 700;
-    color: var(--clr-accent-orange);
+    font-weight: 800;
+    color: #d97706;
 }
 
 .insights-box {
     margin-top: var(--space-md);
     padding: var(--space-md);
-    background: rgba(33, 150, 243, 0.05);
-    border-left: 3px solid var(--clr-accent-blue);
+    background: #f0fdf4;
+    border-left: 4px solid #34d399;
     border-radius: var(--radius-sm);
 }
 
 .insights-box h4 {
-    color: var(--clr-accent-blue);
+    color: #059669;
     font-size: var(--font-size-sm);
     margin-bottom: var(--space-sm);
+    font-weight: 700;
 }
 
 .insights-box ul {
@@ -89,19 +95,21 @@
 }
 
 .insights-box li {
-    color: var(--clr-text-secondary);
+    color: #334155;
     font-size: var(--font-size-sm);
     line-height: 1.6;
     margin-bottom: var(--space-xs);
     padding-left: var(--space-md);
     position: relative;
+    font-weight: 500;
 }
 
 .insights-box li::before {
     content: '→';
     position: absolute;
     left: 0;
-    color: var(--clr-accent-blue);
+    color: #10b981;
+    font-weight: bold;
 }
 
 /* Comparison Table */
@@ -110,16 +118,17 @@
     margin-bottom: var(--space-xl);
     border-radius: var(--radius-md);
     border: 1px solid var(--clr-border);
+    box-shadow: var(--shadow-sm);
 }
 
 .comparison-table {
     width: 100%;
     border-collapse: collapse;
-    background: var(--clr-bg-secondary);
+    background: #ffffff;
 }
 
 .comparison-table thead {
-    background: var(--clr-bg-elevated);
+    background: #f8fafc;
     position: sticky;
     top: 0;
     z-index: 1;
@@ -129,8 +138,8 @@
     padding: var(--space-md);
     text-align: left;
     font-size: var(--font-size-sm);
-    font-weight: 600;
-    color: var(--clr-text-secondary);
+    font-weight: 700;
+    color: #334155;
     border-bottom: 2px solid var(--clr-border);
     white-space: nowrap;
 }
@@ -138,7 +147,7 @@
 .comparison-table td {
     padding: var(--space-md);
     font-size: var(--font-size-sm);
-    color: var(--clr-text-secondary);
+    color: #334155;
     border-bottom: 1px solid var(--clr-border);
 }
 
@@ -147,11 +156,11 @@
 }
 
 .comparison-table tbody tr:hover {
-    background: var(--clr-bg-tertiary);
+    background: #f8faff;
 }
 
 .algorithm-name {
-    font-weight: 600;
+    font-weight: 700;
     color: var(--clr-text-primary) !important;
     display: flex;
     align-items: center;
@@ -162,37 +171,41 @@
     font-size: var(--font-size-sm);
 }
 
+/* Pastel highlights for best/worst cells */
 .metric-best {
-    background: rgba(76, 175, 80, 0.15) !important;
-    color: var(--clr-accent-green) !important;
-    font-weight: 600;
+    background: #dcfce7 !important;
+    color: #166534 !important;
+    font-weight: 700;
     position: relative;
 }
 
 .metric-best::after {
     content: '✓';
     margin-left: var(--space-xs);
-    color: var(--clr-accent-green);
+    color: #166534;
     font-weight: bold;
 }
 
 .metric-worst {
-    background: rgba(244, 67, 54, 0.15) !important;
-    color: var(--clr-accent-red) !important;
+    background: #ffe4e6 !important;
+    color: #9f1239 !important;
+    font-weight: 600;
 }
 
 /* Ranking Section */
 .ranking-section {
-    background: var(--clr-bg-secondary);
+    background: #ffffff;
     border: 1px solid var(--clr-border);
     border-radius: var(--radius-lg);
     padding: var(--space-lg);
+    box-shadow: var(--shadow-sm);
 }
 
 .ranking-section h3 {
     color: var(--clr-text-primary);
     font-size: var(--font-size-lg);
     margin-bottom: var(--space-md);
+    font-weight: 700;
 }
 
 .ranking-list {
@@ -206,31 +219,32 @@
     align-items: center;
     gap: var(--space-md);
     padding: var(--space-sm) var(--space-md);
-    background: var(--clr-bg-tertiary);
+    background: #f8fafc;
     border-radius: var(--radius-md);
     border: 1px solid var(--clr-border);
     transition: all var(--transition-fast);
 }
 
 .rank-item:hover {
-    border-color: var(--clr-accent-blue);
+    border-color: #c4b5fd;
     transform: translateX(4px);
+    box-shadow: 0 2px 8px rgba(167, 139, 250, 0.15);
 }
 
 .rank-first {
-    background: linear-gradient(135deg, rgba(251, 146, 60, 0.1), rgba(251, 191, 36, 0.1));
-    border-color: var(--clr-accent-orange);
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border-color: #fcd34d;
 }
 
 .rank-number {
     font-size: var(--font-size-lg);
-    font-weight: 700;
-    color: var(--clr-accent-blue);
+    font-weight: 800;
+    color: #8b5cf6;
     min-width: 40px;
 }
 
 .rank-first .rank-number {
-    color: var(--clr-accent-orange);
+    color: #d97706;
 }
 
 .rank-name {
@@ -241,10 +255,12 @@
 
 .rank-score {
     font-size: var(--font-size-sm);
-    color: var(--clr-text-tertiary);
+    color: #475569;
     padding: var(--space-xs) var(--space-sm);
-    background: var(--clr-bg-secondary);
+    background: #ffffff;
+    border: 1px solid var(--clr-border);
     border-radius: var(--radius-sm);
+    font-weight: 600;
 }
 
 /* Responsive */

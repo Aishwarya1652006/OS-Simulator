@@ -5,7 +5,8 @@
     max-height: 400px;
     overflow-y: auto;
     padding: var(--space-md);
-    background: var(--clr-bg-tertiary);
+    background: #f8fafc;
+    border: 1px solid var(--clr-border);
     border-radius: var(--radius-md);
     max-width: 65vw;
     width: 100%;
@@ -13,11 +14,14 @@
 
 .explanation-item {
     display: flex;
+    align-items: center;
     gap: var(--space-md);
-    padding: var(--space-sm);
-    background: var(--clr-bg-secondary);
+    padding: var(--space-sm) var(--space-md);
+    background: #ffffff;
+    border: 1px solid var(--clr-border);
     border-radius: var(--radius-md);
-    border-left: 3px solid var(--clr-accent-blue);
+    border-left: 4px solid var(--clr-accent-purple);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }
 
 .explanation-number {
@@ -27,7 +31,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--clr-accent-blue);
+    background: linear-gradient(135deg, #a78bfa, #818cf8);
     color: white;
     border-radius: 50%;
     font-size: var(--font-size-xs);
@@ -38,5 +42,6 @@
     flex: 1;
     font-size: var(--font-size-sm);
     line-height: 1.5;
-    color: var(--clr-text-secondary);
+    color: #334155;
+    font-weight: 500;
 }
